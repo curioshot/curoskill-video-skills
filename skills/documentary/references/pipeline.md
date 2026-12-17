@@ -125,8 +125,11 @@ beat-sync points (chapter titles, reveals), SFX cues, loudness target.
 
 ## Phase 5 — Render gate, assembly, export
 
-- ⏸ Ask local vs distributed (`rendering.md`); long renders are chunked
-  per chapter/scene-range so pause/resume and device assignment work.
+- ⏸ **NOT waivable (ask-gates.md row 11):** STOP and ask verbatim "Render
+  on your own machine, or distributed?" (`rendering.md`); show the render
+  plan, wait for choice + go-ahead — no reply, no render. Long renders
+  are chunked per chapter/scene-range so pause/resume and device
+  assignment work.
 - Assemble: voice, BGM/SFX, captions per preset (flow + story-part
   animations), logo/watermark per `channel-profile.md`,
   lower-thirds/credits as scripted; loudness normalize; export to the

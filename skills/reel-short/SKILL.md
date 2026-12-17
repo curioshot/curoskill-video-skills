@@ -11,6 +11,19 @@ rendered and exported to the exact specs the user chose. Everything is
 code-driven where possible: Three.js/2D canvas, Blender, FreeCAD, FFmpeg,
 local or API TTS.
 
+## ⛔ MANDATORY ASKS — STOP AND ASK (read `references/ask-gates.md` first)
+
+Do not skip any of these. In particular: **before ANY full render or clip
+encode, STOP and ask verbatim — "Render on your own machine, or
+distributed?"** — show the render plan (chunks, specs, per-device
+estimates, popup monitor), then wait for the user's reply and go-ahead.
+"Defaults / autonomous / AI decide" does **NOT** waive the render gate
+(the only exception: the user already chose for this exact render, recorded
+in `01-brief.md`). Preview *stills* shown at the visual preview gate are
+not the full render and never replace this ask. Same rule for the other
+gates in `ask-gates.md`: plan approval, installs, device-power confirm,
+object briefs, channel-kit stages, preview go-forward, draft review.
+
 ## Authority order (highest first)
 
 1. The user's current instruction.

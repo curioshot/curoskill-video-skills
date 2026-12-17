@@ -127,8 +127,10 @@ source, beat-sync points, SFX cues, loudness target + FFmpeg settings).
 
 ## Phase 5 — Render gate, assembly, export
 
-- ⏸ Ask: render on own machine or distributed (`rendering.md`). Show the
-  render plan, get go-ahead, launch the popup monitor.
+- ⏸ **NOT waivable (ask-gates.md row 11):** STOP and ask verbatim "Render
+  on your own machine, or distributed?" (`rendering.md`). Show the render
+  plan, **wait for choice + go-ahead**, then launch the popup monitor.
+  No reply → no render. Defaults/autonomous never substitutes.
 - Assemble: voice (chosen TTS), BGM/SFX beat-synced, captions per preset
   (flow + story-part animations; burned `.ass` or sidecar per specs),
   logo uses + watermark overlay per `channel-profile.md`, loudness

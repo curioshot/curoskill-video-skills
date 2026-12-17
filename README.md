@@ -32,6 +32,12 @@ itself while the video is being made:
   (autonomous)"**.
 - **⏸ Stop after planning** — the plan is approved by you before any
   research, script, or rendering happens.
+- **Mandatory-ask gates, never silently skipped** (`references/ask-gates.md`
+  in each skill) — e.g. before *any* full render the agent must stop and
+  ask **"Render on your own machine, or distributed?"** and wait for your
+  go-ahead; "defaults/autonomous" never waives it. Same non-waivable
+  pattern for installs, device-power confirmation, object briefs,
+  visual-preview go-forward, and draft review.
 - **Governed by a proven content system** — the rules distilled from
   `source-docs/All-Videos-As-Text.txt` (see [Content system](#content-system)).
 - **PC readiness, proven not assumed** — on *any* PC, the skill verifies

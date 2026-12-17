@@ -1,8 +1,16 @@
 # Rendering — local vs distributed + live popup monitor
 
-## A. Render gate (asked when render time comes) ⏸
+## A. Render gate (asked when render time comes) ⏸ — NOT waivable
 
-Ask: **render in your own machine, or distributed rendering?**
+**STOP. Before rendering anything (full frames, clip encodes — preview
+stills already approved at the visual preview gate don't count), ask the
+user verbatim: "Render on your own machine, or distributed rendering?"**
+Show the render plan first (chunks/scenes, output specs, per-device time
+estimates, popup monitor) and **wait for their choice + go-ahead**.
+"Defaults/autonomous/AI decide" never substitutes for this ask — the only
+exception is the user already choosing for this exact render earlier in
+the conversation (record it in `01-brief.md`). If no reply: do not render.
+(See `ask-gates.md` row 11.)
 
 ### Option A — own machine
 Use the confirmed device-power tier (`object-and-camera.md`), show
