@@ -1,0 +1,457 @@
+================================================================================
+ALL VIDEOS AS TEXT
+Text Version of the Data Inside The Videos
+================================================================================
+
+Note: This is the full content of each video written as text -
+what the creator says, what is shown on screen, what examples are given,
+in the order it appears in the video. So you have the video data in text form
+without needing to watch the video again.
+
+Videos included:
+1. https://www.instagram.com/reel/DgS-GIaSB0z/ - @charles.unemployed
+2. https://www.instagram.com/reel/DfY-8rETTPs/ - @robertmckeaveney
+3. https://www.instagram.com/reel/Dg7dPN3M-RK/ - @kallawaymarketing
+4. https://www.instagram.com/reel/DfrEJGFTZ7J/ - @robertmckeaveney
+5. https://www.instagram.com/reel/Dewd5EDO-16/ - @kallawaymarketing
+
+================================================================================
+VIDEO 1
+@charles.unemployed
+10 Website Effects That Don't Feel Like AI Slop
+https://www.instagram.com/reel/DgS-GIaSB0z/
+Date: 2026-11-28
+================================================================================
+
+[VISUAL SETTING]
+A young man with curly hair, wearing a dark tank top, speaks directly
+to camera from a warmly lit room. At the top of the screen there is a
+numbered list titled:
+"10 website effects that don't feel like AI slop"
+As he talks about each effect, the list fills up and screen recordings
+of the websites are shown.
+
+[VIDEO CONTENT AS TEXT]
+
+Introduction:
+He presents a countdown / list of ten high-quality website interaction
+effects that feel crafted rather than generic AI-generated.
+He argues these effects don't look like cheap AI output / AI slop.
+
+Number 1: Liquid Cursor Reveal
+Example shown: Lando Norris website.
+What happens on screen: The cursor moves and stirs a fluid / liquid
+simulation. The liquid parts and reveals an image underneath.
+It is like moving water or fog with your cursor to uncover what is hidden.
+
+Number 2: 3D Page Flythrough
+Example shown: Shopify Editions website.
+What happens on screen: Using Chrome's HTML Canvas API, the entire
+webpage is rendered back into a 3D world. As you scroll, you do not
+just scroll down a flat page, you fly through the page in 3D space.
+
+Number 3: Object Click Momentum
+Example shown: Lusion website.
+What happens on screen: There are clickable 3D shapes / objects.
+When you click them, they have physics and momentum. They knock
+around, bounce, move, and change color when hit.
+
+Number 4: Particle Disintegration
+Example shown: Igloo demo / website.
+What happens on screen: A 3D model is formed by 150,000 particles.
+As the cursor passes through the model, the particles scatter and
+disintegrate. The model breaks apart into particles where the cursor touches.
+
+Number 5: Genie Scroll
+Example shown: Synchronized Studio archive.
+What happens on screen: Cards on the page pinch and stretch like
+the Mac Genie effect when scrolling. The cards deform as they move,
+like being sucked into a narrow point, then expand again.
+
+Number 6: 3D Product Flip
+Example shown: Mana Yerba Mate can.
+What happens on screen: Scrolling spins a 3D product can around.
+In the middle of the turn / flip, the label on the can swaps to a
+different label / flavor. The product rotates and transforms while scrolling.
+
+Number 7: Hyperspace Tunnel
+What happens on screen: The viewer flies down a tunnel made of
+media assets / images. As you scroll, you move forward through the
+tunnel and the media stretches to warp speed around you, like hyperspace.
+
+Number 8: Clip-Path Reveal
+What happens on screen: A homepage is hidden under a mask / clip-path.
+It starts as a thin line / small shape and expands to reveal the
+full homepage. The reveal grows from a small masked area to full screen.
+
+Number 9: Cylinder Carousel
+What happens on screen: A carousel of images is bent around a giant
+tilted 3D cylinder. The images curve around the cylinder surface
+instead of being flat. The carousel rotates around the cylinder.
+
+Number 10: Agentic Build / Self-Building Website
+What happens on screen: A portfolio website builds itself live in
+front of you as you scroll. A swarm of cursors / agents assemble
+the page. You watch the website being built by agents in real time.
+
+[END OF VIDEO / CALL TO ACTION]
+He asks viewers to comment "SITES" to get the links to these websites.
+In comments, he replies offering to DM the links to people who comment.
+
+[WHAT PEOPLE SAID IN COMMENTS - DATA FROM VIDEO POST]
+Many people praised the creativity and award-winning nature of the sites.
+Other people criticized heavy animations for hurting UX, loading times,
+and accessibility on weaker devices.
+Several users commented "SITES" for the call-to-action.
+A recurring discussion was whether such effects are truly hand-coded
+or AI-assisted, reflecting skepticism about "AI slop".
+
+================================================================================
+VIDEO 2
+@robertmckeaveney
+10/10 Content Strategies (Niche Edition)
+https://www.instagram.com/reel/DfY-8rETTPs/
+Date: 2026-11-05
+================================================================================
+
+[VISUAL SETTING]
+A young man with curly brown hair, wearing a navy and white striped
+polo shirt, speaks directly to camera indoors.
+On-screen text title: "10/10 content strategies (niche edition)"
+He lists strategies one by one with on-screen text and graphics.
+
+[VIDEO CONTENT AS TEXT]
+
+He outlines nine strategies for going viral / making content work.
+
+Strategy 1: Watch Time
+He says watch time is the main factor for virality.
+Graphic shown on screen: "Average watch time 21s"
+Meaning: How long people watch on average decides if video goes viral.
+
+Strategy 2: Viral Structure
+He explains viral structure is:
+Hook, Buildup, Payoff.
+Hook at start, buildup in middle, payoff at end.
+
+Strategy 3: Question & Answer Format
+He explains the Question & Answer format.
+The hook presents a question.
+The payoff answers that question.
+Hook = Question, Payoff = Answer.
+
+Strategy 4: Repost Successful Videos
+He advises reposting successful videos after changing one or two
+components.
+Example shown: A trench coat video with 15.1M views, and the same
+type of video reposted getting 14.7M views.
+Change small parts, repost what already worked.
+
+Strategy 5: Trial Reels
+He discusses Trial Reels.
+Post five versions of a video as Trial Reels to test performance
+before sharing the winner widely / to everyone.
+Test different versions, find which performs best, then push that one.
+
+Strategy 6: Take Winning Formats From Other Creators
+He recommends taking winning formats from other creators and
+applying them to your own topic / niche.
+Do not invent format from zero. Use format that already works,
+put your topic inside it.
+
+Strategy 7: The 3 E's of Value
+He introduces the "3 E's of Value":
+1. Entertainment value
+2. Educational value
+3. Emotional value
+Your content must give at least one of these values.
+
+Strategy 8: Baseline Performance
+He explains baseline performance.
+If your videos underperform, you get a smaller initial audience
+for your next videos.
+If your videos outperform, you get a larger initial audience.
+Your recent performance creates your baseline starting point.
+
+Strategy 9: Most Important
+On screen it is labeled: "Most important!"
+He urges viewers to focus on the most important fundamental.
+[The final point emphasizes applying the core principles -
+watch time, structure, and value - above hacks.]
+
+[END OF VIDEO]
+Fast-paced educational talking-head video listing actionable
+content strategies for going viral, emphasizing watch time,
+hook-buildup-payoff structure, repurposing winners, trial reels
+testing, and the three E's of value.
+
+[WHAT PEOPLE SAID IN COMMENTS - DATA FROM VIDEO POST]
+Comments were overwhelmingly supportive. Many users thanked Robert
+for free value and said they will apply strategies immediately.
+Large discussion about Trial Reels feature: how to post five versions,
+spacing, similarity flags, whether they affect baseline metrics.
+Creator replied in comments confirming details like posting trial
+reels at least an hour apart and advising consistency after flops.
+Users shared successes like million-view videos and frustrations
+like low reach and lack of trial reels access.
+Some debated watch time versus shares/saves.
+Others praised the 3 E's framework.
+
+================================================================================
+VIDEO 3
+@kallawaymarketing
+How To Write Un-Skippable Hooks - The 4 S's
+https://www.instagram.com/reel/Dg7dPN3M-RK/
+Date: 2026-12-14
+================================================================================
+
+[VISUAL SETTING]
+A male creator wearing a black KITH shirt and cap speaks directly
+to camera against a dark studio background with shelves.
+On-screen title: "How To Write Un-Skippable Hooks"
+On-screen graphics show his framework: "4 S's of Hookwriting"
+
+[VIDEO CONTENT AS TEXT]
+
+Introduction:
+He teaches his "4 S's" framework for writing un-skippable social
+media hooks.
+He references his own success: billions of views.
+His profile @kallawaymarketing is shown on screen as proof.
+
+The 4 S's Framework:
+
+S Number 1: Subject
+Clarify the topic in the first sentence.
+The viewer must know what the video is about immediately.
+Subject = what is this about.
+
+S Number 2: Stakes
+Frame the desired outcome or pain point viewers care about.
+Stakes = why should I care, what do I gain or lose.
+This is the outcome they want or the pain they want to avoid.
+
+S Number 3: Simple
+Use third-grade level language.
+Keep words simple so anyone can understand instantly.
+Do not use complex words.
+
+S Number 4: Super Clear
+Keep it short, punchy, and active voice.
+Cut extra words. Make sentence super clear.
+Short and direct, not long and confusing.
+
+Demonstration:
+He demonstrates the framework by building a hook live on screen,
+applying Subject, Stakes, Simple, and Super Clear step by step.
+
+[END OF VIDEO / CALL TO ACTION]
+He concludes by offering a free "Hook Writing Principles Doc"
+if viewers comment "Hooks".
+Mockups of document pages are shown on screen.
+Comment "Hooks" and he will send the document.
+
+[WHAT PEOPLE SAID IN COMMENTS - DATA FROM VIDEO POST]
+Comments showed appreciation for the framework.
+Multiple users affirmed that stakes are often omitted / forgotten.
+Several asked for the promised document, creator replied confirming
+DMs were sent.
+One user noted applicability to pitch decks and blog headlines,
+not just short-form video.
+Overall sentiment constructive and appreciative.
+
+================================================================================
+VIDEO 4
+@robertmckeaveney
+How To Diagnose Weak Retention Using Watch-Time Graph
+https://www.instagram.com/reel/DfrEJGFTZ7J/
+Date: 2026-11-12
+================================================================================
+
+[VISUAL SETTING]
+A young man with curly brown hair, wearing a gray and black fleece
+zip-up, stands indoors and speaks directly to camera, gesturing.
+Graphics of audience retention curves / watch-time graphs appear
+above his head throughout the video.
+
+[VIDEO CONTENT AS TEXT]
+
+Introduction:
+He delivers a tutorial on analyzing video watch time / retention graph.
+He shows different shapes of retention curves and explains what
+each shape means and what problem it shows.
+
+Shape 1: Steep Early Drop
+He shows a graph where watch time drops steeply at the beginning.
+He says: If watch time looks like this, your hook is the problem.
+Fix for hook problem:
+- You need to spark a question in viewer's mind.
+- Use visual hook, verbal hook, text hook, and audio hook.
+- Copy viral formats.
+Hook must make viewer ask a question and want to stay.
+
+Shape 2: Gradual Decline In Middle
+He shows a graph where watch time gradually declines through middle.
+He says: If it looks like this, your buildup is the problem.
+Fix for buildup problem:
+- Strengthen the question.
+- Don't drag it out.
+- Re-hook every few seconds.
+Keep building tension and curiosity in middle, do not bore them.
+
+Shape 3: Drop At The End
+He shows a graph where watch time drops at the end.
+He says: If it looks like this, your payoff is the problem.
+Fix for payoff problem:
+- Answer the question from the hook.
+- Educate them, entertain them, or move them emotionally.
+- Place payoff at the end of video.
+Payoff must satisfy viewer at the end.
+
+Good Example Shape: Curve Stays High
+He then shows a positive example where the retention curve stays high.
+He explains why it worked:
+- The hook made the viewer ask a question.
+- The buildup kept them engaged by strengthening the question.
+- The payoff answered it, so they watched all the way through.
+
+[END OF VIDEO / CALL TO ACTION]
+He concludes by encouraging viewers to follow for more content strategies.
+Instagram profile shown on screen:
+Robert McKeaveney, 464K followers, co-owner of @wantsandneedsbrand_
+
+[WHAT PEOPLE SAID IN COMMENTS - DATA FROM VIDEO POST]
+Comments dominated by aspiring creators sharing screenshots of their
+own analytics and asking what the shape means.
+Many confused views-over-time graph with retention percentage graph.
+Many expressed gratitude and requested further coaching.
+Others debated whether high views with low retention still counts as success.
+Recurring thread: users misreading graph, creator and others explaining
+purple line shows percentage watched, not total views.
+Sentiment largely appreciative but noisy, with self-promotion and spam.
+Creator replies selectively, reinforcing hook-first diagnosis.
+
+================================================================================
+VIDEO 5
+@kallawaymarketing
+Modern Story Arc vs Traditional Story Arc
+https://www.instagram.com/reel/Dewd5EDO-16/
+Date: 2026-10-21
+================================================================================
+
+[VISUAL SETTING]
+A male creator wearing a black hoodie and cap delivers educational
+video about why videos fail on social media.
+Graphics show story arcs / intensity curves.
+Screenshots of his course platform shown at end.
+
+[VIDEO CONTENT AS TEXT]
+
+Introduction / Problem:
+He explains why videos fail on social media.
+Creators are using the wrong story arc.
+They are using the "Traditional Story Arc" taught in school.
+
+Traditional Story Arc - What School Taught:
+The traditional five-act story arc is:
+1. Initial Conflict
+2. Rising Action
+3. Climax
+4. Falling Action
+5. Resolution
+
+This arc starts low, builds slowly through rising action,
+reaches one climax in the middle, then falls and resolves.
+
+Why Traditional Arc Fails On Social Media:
+It doesn't work on social media because viewers scroll away
+before the climax.
+You start at low intensity, build slowly, and by the time you
+get to the good part, most viewers are gone.
+Viewers drop off early and never reach climax.
+
+Modern Story Arc - What To Use Instead:
+He promotes a "Modern Story Arc" needed for platforms like
+Reels and TikTok.
+
+Step 1: Start At 70% Intensity
+You must start at 70% intensity with a strong hook in the
+first five seconds.
+Do not start at 0%. Start high.
+First 5 seconds = hook, rapidly establish context.
+
+Step 2: Spike To 100% By 5-10 Seconds
+Spike to 100% intensity by 5 to 10 seconds.
+Use one of these to create the spike:
+- Contrast moment
+- Contrarian take
+- Shocking stat
+This spike releases dopamine and hooks viewer fully.
+
+Step 3: Stack Multiple Mini-Peaks
+Then maintain attention by stacking multiple mini-peaks
+instead of one big climax.
+Peak, release, peak, release, over and over.
+Re-hook repeatedly to bring intensity back up.
+Climax does not happen once, it happens many times as mini-peaks.
+
+Summary of Modern Arc in Video:
+Traditional: Start low, one climax in middle, slow build.
+Modern: Start at 70%, spike to 100% in 5-10 seconds,
+then stack mini-peaks until end.
+
+[END OF VIDEO / CALL TO ACTION]
+Video concludes with promotion for his "4-Week Content Growth Program".
+Screenshots of course platform shown.
+He urges viewers to comment "Launch" to receive the link.
+He promises to teach storytelling principles, psychology triggers,
+and structures in the program.
+
+[WHAT PEOPLE SAID IN COMMENTS - DATA FROM VIDEO POST]
+Comments showed mix of agreement and skepticism.
+Several users affirmed premise about cracked attention spans and
+need for early hooks, citing personal experience with slow intros.
+Others requested concrete implementation steps, calling advice
+buzzword-heavy.
+A few defended authentic slow growth over algorithmic tactics.
+Meta-discussion about Freytag's pyramid history and whether approach
+is storytelling or algorithm conformity.
+Overall sentiment interested but seeking more actionable detail.
+
+================================================================================
+END OF ALL VIDEOS AS TEXT
+================================================================================
+
+Summary List - All Video Data In Short Form:
+
+VIDEO 1 - Charles: 10 website effects list
+1 Liquid cursor reveal, 2 3D page flythrough, 3 Object click momentum,
+4 Particle disintegration, 5 Genie scroll, 6 3D product flip,
+7 Hyperspace tunnel, 8 Clip-path reveal, 9 Cylinder carousel,
+10 Agentic build. CTA comment SITES.
+
+VIDEO 2 - Robert: 9 content strategies
+1 Watch time, 2 Hook-Buildup-Payoff, 3 Question & Answer,
+4 Repost winners changing 1-2 things, 5 Trial Reels 5 versions,
+6 Steal winning formats, 7 3 E's Entertainment Educational Emotional,
+8 Baseline performance, 9 Most important fundamental.
+
+VIDEO 3 - Kallaway: 4 S's Hook Framework
+1 Subject, 2 Stakes, 3 Simple, 4 Super Clear.
+CTA comment Hooks for free doc.
+
+VIDEO 4 - Robert: Retention Graph Diagnosis
+Early steep drop = Hook problem.
+Middle gradual decline = Buildup problem.
+End drop = Payoff problem.
+High flat curve = Good hook, buildup, payoff.
+
+VIDEO 5 - Kallaway: Modern Story Arc
+Traditional arc fails, viewers scroll before climax.
+Modern arc: Start 70% in first 5s, spike 100% in 5-10s with
+contrast / contrarian / shocking stat, stack mini-peaks.
+CTA comment Launch for 4-Week Program.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

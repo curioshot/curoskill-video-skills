@@ -1,0 +1,24 @@
+# Generated agent mirrors — recreate with: python tools/sync_skills.py
+/.opencode/
+/.claude/
+/.agents/
+/.codex/
+/.gemini/
+/.antigravity/
+
+# Per-video production outputs
+/videos/
+
+# Python
+__pycache__/
+*.pyc
+
+# Render monitor working files
+render-status*.json
+*.commands.json
+
+# Secrets / local env — never commit credentials
+.env
+*.key
+*.pem
+credentials*
