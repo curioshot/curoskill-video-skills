@@ -37,6 +37,18 @@ an effect is used), asset/code path, license/credit if sourced.
 category + asset/code) | Camera (object↔camera, see object-and-camera) |
 Music/SFX cue`
 
+## Lemo-Opuscar library (fetch-on-use style source)
+Documentaries may use Lemo-Opuscar styles per chapter or film-wide —
+notably its **Edit & Documentary** category (archive footage/photos/
+documents/data cut and credited by code), Data & Maps, Instruments &
+Evidence, and 3D/Miniature reconstructions. When chosen, the agent
+**must install/fetch the library first** per `source-bundles.md` §4
+(wrapper setup → `~/lemo-opuscar` → `deps`; Edit & Documentary demo
+tools fetched *before* treatment), then build following `$LIB/AGENTS.md`
++ style `STYLE.md` under CuroSkill gates/specs. Scene table records:
+Lemo style + `$LIB` path (+ chapter mapping). ✦ styles need a
+user-provided image generator — check readiness or re-pick the style.
+
 ## Preview stills + channel overlays
 - Every build must be able to export a cheap still frame at any scene
   timestamp (Three.js/canvas capture, Blender/FreeCAD render, archive/

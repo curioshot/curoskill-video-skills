@@ -74,6 +74,10 @@ chapter, mini-peak map, scenes + methods, voices/music, export specs.
   models ~0.5–1.6GB, apps) → ask first** with name, why, size, command,
   then re-check ⏸. Warn on CPU transcription/render times
   before long runs (Hindi turbo ≈ video length or longer on CPU).
+- If Lemo-Opuscar styles were chosen (per chapter or film-wide),
+  **install/fetch the library now** per `source-bundles.md` §4 (wrapper
+  setup + `deps`; Edit & Documentary styles fetch demo tools before
+  treatment) and read `$LIB/AGENTS.md` + each style's `STYLE.md`.
 
 ## Phase 2 — Script (chaptered)
 
@@ -102,8 +106,10 @@ beat-sync points (chapter titles, reveals), SFX cues, loudness target.
 - Device-power justification + object briefs first
   (`object-and-camera.md`) ⏸ (documentaries often need Blender/FreeCAD
   reconstructions and Three.js maps/charts — justify per scene class).
-- Build per scene (`visual-methods.md`) in `code/`; run the object/scene
-  portion of QA (`qa-checklist.md`) after each build. Archive/stock
+- Build per scene (`visual-methods.md`) in `code/` — Lemo-Opuscar styles
+  (when chosen) follow `$LIB/AGENTS.md` + style sheets from the fetched
+  library; run the object/scene portion of QA (`qa-checklist.md`) after
+  each build. Archive/stock
   segments: record exact in/out timestamps + license in the scene table.
 
 ## Phase 4.5 — Visual preview gate ⏸ (show sample pics, wait to go forward)

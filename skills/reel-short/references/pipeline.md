@@ -73,6 +73,10 @@ be produced. **⏸ STOP after planning** — user approves or edits first.
   the user first** with name, why, size and command, then re-check ⏸.
   Note CPU transcription time warnings (Hindi turbo model ≈ video length
   or longer on CPU) before long runs/downloads.
+- If a Lemo-Opuscar style was chosen, **install/fetch the library now**
+  per `source-bundles.md` §4 (wrapper setup + `deps`; ~200MB clone, a few
+  minutes — surface cost/system-tool gaps in the plan; no silent system
+  installs), and read `$LIB/AGENTS.md` before scripting/building.
 
 ## Phase 2 — Script
 
@@ -103,7 +107,7 @@ source, beat-sync points, SFX cues, loudness target + FFmpeg settings).
   stock terms / web assets / AI prompts / real code (Three.js, Blender
   Python, FreeCAD Python) saved under `code/`. Use the chosen bundled
   style (faceless-shorts styles / ai-video-editor styles / stream-clips
-  layouts) when its mode was selected.
+  layouts / fetched Lemo-Opuscar library styles) when its mode was selected.
 - After each object/scene: run the object portion of the QA loop
   (`qa-checklist.md`) before moving on.
 

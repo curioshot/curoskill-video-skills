@@ -41,8 +41,11 @@ a winning format, note candidate formats from reference research.
   (history/maps — strong documentary fit), Tall Tale 3D;
   ai-video-editor styles — Warm Canvas, Creator Motion Graphics,
   Clean Tech, Software Walkthrough, Data Story (charts/counters),
-  Chalk Talk, Pop Info; stream-clips only if restructuring a long
-  source. Or "AI recommend from topic".
+  Chalk Talk, Pop Info; **Lemo-Opuscar library** (99 film styles incl.
+  Edit & Documentary / Data & Maps categories — per chapter or film-wide;
+  agent must fetch/install it before building, `source-bundles.md` §4);
+  stream-clips only if restructuring a long source. Or "AI recommend
+  from topic".
 
 ## 5. Voice + music (detail in `voice-and-music.md`)
 TTS source (own machine / Sarvam / Deepgram / other site·API / AI decide),

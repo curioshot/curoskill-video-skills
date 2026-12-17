@@ -34,6 +34,18 @@ an effect is used), asset/code path, license/credit if sourced.
 category + asset/code) | Camera (object↔camera, see object-and-camera) |
 Music/SFX cue`
 
+## Lemo-Opuscar library (fetch-on-use style source)
+When the chosen/named style is a Lemo-Opuscar style (99 styles, 15
+categories: painting, sketch/board, print, graphic/type, line diagrams,
+cartoons, games, film/tape, screens, light/lines, 3D/miniature,
+instruments/evidence, data/maps…), the agent **must install/fetch the
+library first** per `source-bundles.md` §4 (wrapper setup → `~/lemo-opuscar`
+→ `deps`), then build following `$LIB/AGENTS.md` + the style's `STYLE.md`,
+with CuroSkill gates/specs on top. Scenes record: Lemo style name + `$LIB`
+path, treatment/stills locations. Data/science explainers can use real
+material (satellite/LiDAR/CAD/archive scans) as upstream supports; ✦ styles
+need a user-provided image generator (check readiness, else re-pick).
+
 ## Preview stills + channel overlays
 - Every build must be able to export a cheap still frame at any scene
   timestamp (Three.js/canvas capture, Blender/FreeCAD render, or the

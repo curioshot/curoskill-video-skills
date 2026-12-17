@@ -37,7 +37,10 @@ a winning format, note candidate formats from reference research.
   ai-video-editor styles — Warm Canvas, Creator Motion Graphics,
   Clean Tech, Software Walkthrough, Data Story, Chalk Talk, Pop Info;
   stream-clips layouts — stack (facecam over content), crop (follow
-  face), blur (blurred backdrop). Or "AI recommend from topic".
+  face), blur (blurred backdrop); **Lemo-Opuscar library** (99 film styles
+  by category — name one or let the skill shortlist by topic; agent must
+  fetch/install it before building, per `source-bundles.md` §4). Or
+  "AI recommend from topic".
 
 ## 5. Voice + music (detail in `voice-and-music.md`)
 TTS source (own machine / Sarvam / Deepgram / other site·API / AI decide),

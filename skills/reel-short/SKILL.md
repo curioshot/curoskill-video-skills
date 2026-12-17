@@ -23,8 +23,11 @@ local or API TTS.
    rule silently.
 3. This SKILL.md + the other files in `references/` (read them as directed).
 4. Bundled source skills in the project's `source-skills/` folder
-   (`faceless-shorts`, `ai-video-editor`, `stream-clips`) — see
-   `references/source-bundles.md`. Their setup/intake/style rules are
+   (`faceless-shorts`, `ai-video-editor`, `stream-clips`) and the
+   **fetch-on-use Lemo-Opuscar library** (99 film styles — not vendored or
+   pre-installed; when a Lemo style is chosen the agent must install/fetch
+   it per `references/source-bundles.md` §4 and build from its guides) —
+   see `references/source-bundles.md`. Their setup/intake/style rules are
    subordinate to the gates and questions below.
 
 If a bundled source is missing (skill copied alone to another agent), work

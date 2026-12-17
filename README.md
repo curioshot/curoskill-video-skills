@@ -159,6 +159,14 @@ graphics styles (Warm Canvas, Data Story, Chalk Talk, …) ·
 folders next to a globally installed skill to carry the engines along;
 without them the CuroSkill skills still run in core mode.
 
+**Lemo-Opuscar (fetch-on-use, not vendored/installed):** the skills also
+know the [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) library
+of 99 code-drawn film styles. Pick a Lemo style in Phase 0 (or let the
+skill recommend one) and the agent installs/fetches the library at that
+point (`~/lemo-opuscar`, wrapper setup + deps), then builds from its
+`AGENTS.md`/`DIRECTOR.md`/`TECHNIQUE.md` + style sheet under CuroSkill's
+gates and specs. Code MIT; docs CC BY-NC 4.0 — credit Lemomo (LemoLab).
+
 ## Requirements — checked, not assumed
 
 The skills run a two-pass **PC readiness check** on every machine

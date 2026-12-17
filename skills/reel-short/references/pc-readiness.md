@@ -37,6 +37,7 @@ Check everything the **approved plan actually needs**:
 |---|---|
 | Python packages | `ai-video-editor`: faster-whisper, playwright, numpy, pillow (`scripts/setup.py --check`). `faceless-shorts`: its venv + Kokoro + Whisper models (`setup.sh` → "All set", then `selftest.sh` → "SELFTEST PASSED" — view the contact sheet it names). `stream-clips`: `streamclips setup` → READY, `doctor` anytime |
 | 3D tools (only if chosen) | `blender --version`, `freecad --version` on PATH |
+| Lemo-Opuscar (only if a Lemo style is chosen) | library fetched at `~/lemo-opuscar` (`AGENTS.md`/`DIRECTOR.md`/`TECHNIQUE.md` readable, `LIB=` printed by wrapper setup), `deps` done (voice/music only if needed), system tools Node 20+ / FFmpeg 7+ / Python 3.11+; ✦ styles: image-generator readiness check per `$LIB/AGENTS.md`. Not pre-installed by this repo — agent installs/fetches it when the style is chosen (`source-bundles.md` §4) |
 | Distributed devices (only at render gate) | per-device: SSH/ADB connection test + remote tool versions (see `rendering.md`) |
 | TTS source (only if chosen) | local engine command runs / API reachable with the *user's own* credentials (never ask for keys in chat) |
 | Network (only if needed) | web research / model download reachable |

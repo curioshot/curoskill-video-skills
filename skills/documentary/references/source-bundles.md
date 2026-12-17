@@ -71,6 +71,43 @@ for science, Night File for mystery) reused per chapter are primary.
 - Rights: only clip creators who allow clipping; age-restricted/sub-only
   sources need the user's own browser login (handoff, never bypass).
 
+## 4. `lemo-opuscar` — fetch-on-use film-style library (not vendored, not pre-installed)
+
+Upstream: https://github.com/lemomo-ai/lemo-opuscar (Lemomo/LemoLab) — 99
+code-drawn film styles in 15 categories, incl. an **Edit & Documentary**
+category (archive-footage/document styles) plus Data & Maps, 3D &
+Miniature, Instruments & Evidence. Guided by `$LIB/AGENTS.md`,
+`$LIB/DIRECTOR.md`, `$LIB/TECHNIQUE.md`; each style has `STYLE.md` + demo.
+**This repo does not vendor or pre-install it** (~200MB library; docs
+CC BY-NC 4.0 — see Licences). Use:
+
+- **When:** user names a Lemo style, picks "Lemo-Opuscar library" in
+  Phase 0, or autonomous mode selects one as clearly best (documentary/
+  explainer/data-map/painting looks…). For chaptered documentaries, one
+  Lemo style per chapter or one film-wide style are both allowed — the
+  plan states which, with chapter/style mapping.
+- **Agent must install/fetch it then** (after PC-readiness; report
+  size/time + missing system tools — Node 20+, FFmpeg 7+, Python 3.11+/uv —
+  in the plan; no silent system installs):
+  1. Wrapper: copy upstream `plugin/skills/lemo-opuscar/` into this
+     agent's skills folder (Claude Code may use the plugin marketplace
+     commands in upstream's README instead).
+  2. `sh "<wrapper>/scripts/setup.sh"` (Windows: Git Bash) → library at
+     `~/lemo-opuscar`, prints `LIB=<path>`; then `setup.sh deps` early,
+     `deps voice`/`deps music` only if needed.
+  3. Follow `$LIB/AGENTS.md` + chosen style's `STYLE.md` (Edit &
+     Documentary styles: fetch demo tools *before* treatment per upstream;
+     other styles: demo source only after `TREATMENT.md`). Map upstream's
+     `<name>/` project folder onto `videos/<slug>/`; run tools from `$LIB`
+     with absolute project paths; stills/contact-sheet before full render.
+  4. ✦ styles need a user-provided image generator — check readiness,
+     else choose another style.
+- Our gates still govern (Phase 0 answers, plan stop, content system,
+  object briefs, preview gate, render gate, QA, export specs, publish
+  bundles) over upstream defaults like 1920×1080@24. Upstream
+  "make a style your own" (`~/lemo-my-styles/`) may be offered for a
+  lasting channel style; record it in `channel-profile.md`.
+
 ## Licences (from bundle READMEs)
 
 Bundle code/drawings/sounds are original/free for use in videos;
@@ -78,3 +115,8 @@ Inter font SIL OFL 1.1; Kokoro-82M Apache-2.0; faster-whisper/Whisper
 MIT; Three.js MIT (vendor copies include `LICENSE-three.txt`). Sourced
 stock/web/music assets still need per-asset licence/credit records in
 `assets-sources.md`.
+Lemo-Opuscar (fetched on use, not vendored): code MIT; docs/style prompts
+CC BY-NC 4.0 with upstream's permission to make your own films (incl.
+commercial/client films) — but selling/redistributing the library docs,
+whole or adapted, as a product needs a commercial licence from Lemomo.
+Credit Lemo-Opuscar by Lemomo (LemoLab) when sharing adapted docs.
