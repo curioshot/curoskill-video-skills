@@ -68,6 +68,31 @@ single vs multi-voice, music mood, beat-sync yes/no, loudness target.
   stereo/mono, loudness (−14 LUFS YouTube default). Explain each briefly.
 - Re-confirm these specs at the render gate; never silently change them.
 
+## 7. Channel kit — watermark + logo (`channel-kit.md`)
+For each: None / I have one (ask location or provide file into
+`channel-assets/`) / Create new (step-by-step wizard, one stage at a
+time: concept, design/style, shape, colours, **font**, effects,
+placement/size/opacity/timing) / AI decide. Saved + reused via
+`channel-profile.md`; logo↔watermark relationship asked explicitly.
+
+## 8. Caption design, flow, animations (`captions.md`)
+Style (font/weight/size, colours incl. highlight, background/stroke/
+shadow, case, alignment, words-per-line), flow (karaoke / phrase pop /
+line-by-line / typewriter / rolling), named animations catalog
+(Pop, Stamp, Karaoke Highlight, Zoom Punch, Wave, Wipe Reveal…), assigned
+**by story part** (Cold Open / chapter intro / narration / reveal /
+payoff / CTA) by default — or same whole-video / per-scene / keyword
+triggers. Preset saved to `channel-profile.md`.
+
+## 9. Platforms + publish bundle + CTA (`platforms-and-cta.md`)
+- Post platforms (**multi-select**, before creating): YouTube /
+  Instagram / Rumble / Facebook / Other (type platform name).
+- Same file for all / separate export per platform / AI recommend.
+- CTA: none / single / different per platform / AI recommend; goal +
+  wording-style options per platform; skill drafts 3 per platform for
+  the user to pick/edit in the plan. Placement confirmed (spoken /
+  on-screen / pinned / description / end screen).
+
 ## Outputs the skill must produce (per video)
 
 `videos/<slug>/`: `00-plan.md` (approved plan) · `01-brief.md` (all Phase-0
@@ -75,9 +100,10 @@ answers + autonomous choices + txt deviations) · `02-script.md` (chaptered
 timed script: chapter | time | voiceover | on-screen caption | visual |
 music/SFX, chapter timestamps) ·
 `03-scenes.md` (per-scene build instructions/assets/code paths) ·
-`04-voice-music.md` · `05-package.md` (titles, thumbnail concepts/text,
-description with chapter timestamps + credits/sources, tags, pinned
-comment) · `06-qa-checklist.md` ·
+`04-voice-music.md` · `05-package.md` (index of per-platform bundles;
+titles, thumbnail concepts/text, description with chapter timestamps +
+credits/sources, tags, pinned comment) · `publish/<platform>/` bundles ·
+`previews/` (contact sheet + sample pics) · `06-qa-checklist.md` ·
 `07-render-plan.md` · `assets-sources.md` · `object-briefs/` ·
 `code/` (Three.js HTML/JS, Blender/FreeCAD Python, FFmpeg commands) ·
 `subtitles.srt` · `render-status.json`.

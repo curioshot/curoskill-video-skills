@@ -95,3 +95,6 @@ UX and weak devices — they must pass the device-power justification
 End with one clear action (comment a keyword, follow, watch next, answer
 in comments). Commenting-for-resource CTAs appear in the source videos;
 use a CTA that fits the user's goal — ask in Phase 0 if unstated.
+Per-platform CTA wording/placement follows `platforms-and-cta.md`
+(single CTA everywhere, or a different tailored CTA per chosen app;
+skill drafts 3 options, user picks).

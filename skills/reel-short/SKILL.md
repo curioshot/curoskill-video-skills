@@ -47,6 +47,22 @@ installed.
   approval (bundle `setup --check`/`doctor`/`selftest` signals, Python
   packages, 3D/TTS tools the plan needs). Show a PASS/MISSING table;
   anything missing → ask before installing, then re-check until ready.
+- **Channel kit: watermark + logo.** Phase 0 asks none / have-one
+  (location or provide) / create / AI-decide for each. Creation runs the
+  step-by-step, one-stage-at-a-time wizards in `references/channel-kit.md`
+  (design, font, placement…); results persist in project `channel-assets/`
+  + `channel-profile.md` and are reused unless overridden.
+- **Captions design ask.** Style, flow, and named animations assigned by
+  story part (Hook/Buildup/Reveal/Payoff/CTA) per `references/captions.md`;
+  preset saved in `channel-profile.md`.
+- **Platforms + CTA ask (before creating).** Multi-select post platforms
+  (YouTube/Instagram/Rumble/Facebook/other-typed), same-file vs
+  per-platform export, and CTA none/single/per-platform with the skill
+  drafting 3 options per platform — `references/platforms-and-cta.md`.
+- **Visual preview gate.** After visuals are built, show labeled sample
+  pics (all-scene contact sheet + multi-angle object shots) and ⏸ wait:
+  go forward, or revise → rebuild → new samples. No rendering on
+  unapproved visuals.
 - **Stop after planning.** Present the plan and wait for the user's approval
   or edits before researching or scripting.
 - **Ask before installing** any package, model, or app (name, why, size,
@@ -77,7 +93,8 @@ Read `references/pipeline.md` in full and follow its phases in order:
 0. Mode + intake questions (format, duration presets `30/45/55/60/75/120s`
    or custom, voiceover language EN/HI/BN, caption language + script form,
    topic/audience/tone, creation mode, visual method, voice/music/TTS,
-   export specs with descriptions).
+   export specs with descriptions, watermark/logo channel kit, caption
+   style/flow/animations by story part, post platforms + CTA).
    **Stop after the plan → user approval.**
 1. Collect sources: web research for facts, reference pics/videos/docs for
    real objects → `assets-sources.md` (link + license/credit per source).
@@ -93,20 +110,29 @@ Read `references/pipeline.md` in full and follow its phases in order:
    `references/object-and-camera.md`): stock search terms, web sources with
    licenses, AI prompts, or real Three.js/Blender/FreeCAD code in the
    video's `code/` folder. Follow the source-skill style chosen in Phase 0.
+   **Visual preview gate ⏸**: labeled all-scene contact sheet +
+   multi-angle object sample pics shown to the user; go-forward or
+   revise-loop before any render.
 5. Render gate → local or distributed (`references/rendering.md`), popup
-   monitor with pause/resume, then assemble (voice, BGM/SFX, captions)
-   and export to the chosen codec/resolution/fps/aspect/file specs.
+   monitor with pause/resume, then assemble (voice, BGM/SFX, captions per
+   preset, logo/watermark overlays per channel profile) and export to
+   the chosen codec/resolution/fps/aspect/file specs — one master or one
+   export per platform as decided in Phase 0.
 6. QA loop (`references/qa-checklist.md`): cross-question yourself per
    object, per scene, and per frame; fix → re-check until pass or the user
-   waives an item. Then deliver a draft for review.
+   waives an item. Deliver draft + per-platform publish bundles
+   (`publish/<platform>/`) for review.
 
 ## Outputs per video: `videos/<slug>/`
 
 `00-plan.md` · `01-brief.md` · `02-script.md` · `03-scenes.md` ·
-`04-voice-music.md` · `05-package.md` (titles, cover text, description,
-hashtags, pinned comment) · `06-qa-checklist.md` · `07-render-plan.md` ·
-`assets-sources.md` · `object-briefs/` · `code/` · `subtitles.srt` ·
-`render-status.json`
+`04-voice-music.md` · `05-package.md` (index of per-platform bundles) ·
+`publish/<platform>/` (title/description/tags/hashtags/pinned per platform) ·
+`previews/` (contact sheet + sample pics) · `06-qa-checklist.md` ·
+`07-render-plan.md` · `assets-sources.md` · `object-briefs/` · `code/` ·
+`subtitles.srt` (+ `.ass` if styled) · `render-status.json`.
+Channel-level (project root, reused): `channel-assets/` (logo/watermark
+files), `channel-profile.md`, `voice-presets.md`.
 
 ## Defaults (only when user picks autonomous / "defaults")
 

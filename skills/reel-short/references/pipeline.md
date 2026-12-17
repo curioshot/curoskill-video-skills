@@ -49,7 +49,12 @@ installed. Full Pass 2 (bundle setup/doctor/selftest, packages, chosen
 Ask per `intake-questions.md`: mode, format, duration, voiceover language,
 caption language + script form, topic/audience/tone, creation mode,
 visual method/style, voice/music/TTS choices (each with an autonomous
-option), export specs with descriptions. Then write the **plan**
+option), export specs with descriptions, watermark/logo channel kit
+(`channel-kit.md` — wizards run one stage at a time if creating),
+caption style/flow/animations by story part (`captions.md`), post
+platforms (multi-select) + same-vs-separate export + CTA
+(`platforms-and-cta.md`, skill drafts 3 CTA options per platform).
+Then write the **plan**
 (`00-plan.md`): understanding, angle, 4 S's hook candidates, structure
 with mini-peaks, scenes + methods, voices/music, export specs, files to
 be produced. **⏸ STOP after planning** — user approves or edits first.
@@ -102,19 +107,38 @@ source, beat-sync points, SFX cues, loudness target + FFmpeg settings).
 - After each object/scene: run the object portion of the QA loop
   (`qa-checklist.md`) before moving on.
 
+## Phase 4.5 — Visual preview gate ⏸ (show sample pics, wait to go forward)
+
+- Render cheap test stills of the built visuals — **all scenes**: export
+  labeled sample frames (`previews/scene-<nn>-<timestamp>.png`, key moment
+  per scene; stock/AI scenes show their chosen asset frames) assembled
+  into `previews/contact-sheet.png`, plus multi-angle hero shots per
+  created object (front/side/top/perspective per its camera spec).
+  Test renders use reduced settings per the device tier — no full render yet.
+- **Show the pics to the user** (in-chat images and/or file paths) with
+  scene/camera labels. ⏸ Ask: go forward, or revise (notes per scene/object)?
+- Go forward → record approval in `01-brief.md`/QA, proceed to Phase 5.
+  Revise → loop to Phase 4 for the flagged scenes/objects only, re-export
+  sample pics for changed scenes, show again. No rendering on unapproved visuals.
+
 ## Phase 5 — Render gate, assembly, export
 
 - ⏸ Ask: render on own machine or distributed (`rendering.md`). Show the
   render plan, get go-ahead, launch the popup monitor.
-- Assemble: voice (chosen TTS), BGM/SFX beat-synced, captions burned or
-  sidecar per specs, loudness normalize. Export to the exact
-  codec/resolution/fps/aspect/container chosen in Phase 0.
+- Assemble: voice (chosen TTS), BGM/SFX beat-synced, captions per preset
+  (flow + story-part animations; burned `.ass` or sidecar per specs),
+  logo uses + watermark overlay per `channel-profile.md`, loudness
+  normalize. Export to the exact codec/resolution/fps/aspect/container
+  chosen in Phase 0 — one master file, or one export per chosen platform
+  (each beside its `publish/<platform>/` bundle).
 
 ## Phase 6 — QA + delivery
 
 - Full QA loop (`qa-checklist.md`) incl. sync & category-fit checks,
   txt-compliance, and ffprobe verification of the exported file.
-- Deliver draft + `05-package.md` (titles/cover/description/hashtags/
-  pinned comment; trial-reel variants if chosen; repost-variant notes if
-  this is a repost). ⏸ User reviews; revisions loop back to the owning
+- Deliver draft + `05-package.md` index + per-platform bundles in
+  `publish/<platform>/` (title/description-or-caption/tags incl. YT
+  Studio tags, hashtags, cover text, pinned comment, CTA per platform;
+  trial-reel variants if chosen; repost-variant notes if this is a
+  repost). ⏸ User reviews; revisions loop back to the owning
   phase (diagnose with the retention-shape rules if analytics are shared).

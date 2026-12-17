@@ -75,7 +75,8 @@ Blender Python, FreeCAD Python, FFmpeg) and export to your exact specs.
 
 ```
 Phase 0  ASK        format · duration · voiceover + caption languages ·
-                    topic · mode · visuals · voice/music/TTS · export specs
+                    topic · mode · visuals · voice/music/TTS · export specs ·
+                    logo/watermark · caption design · platforms + CTA
          ── plan ──⏸ STOP: you approve before anything is produced
 Phase 1  SOURCES    web research + reference pics/videos/docs (licensed,
                     credited) · PC-readiness Pass 2 · installs only if you say yes
@@ -86,6 +87,8 @@ Phase 3  SOUND      TTS-ready text (local / Sarvam / Deepgram / other),
                     multi-voice casting, BGM/SFX per scene, beat-sync, loudness
 Phase 4  BUILD      object briefs from you → Three.js / Blender / FreeCAD /
                     stock / web / AI scenes; micro-detail camera per scene
+         ── ⏸ VISUAL PREVIEW: all-scene contact sheet shown to you;
+            go forward or revise loop (no rendering on unapproved visuals)
 Phase 5  RENDER     ⏸ your machine or distributed (SSH / USB-ADB devices),
                     live Python popup monitor with per-device Pause/Resume,
                     assembly + export to your codec/resolution/fps/aspect
@@ -183,6 +186,29 @@ packages the approved plan needs. Typical needs, all free/open-source:
   or autonomous. Fixed narrator presets per language persist in
   [`voice-presets.md`](voice-presets.md).
 
+## Channel kit, captions, platforms & CTAs
+
+- **Logo & watermark** — asked in Phase 0: none / you have one (give its
+  location or provide the file) / create it step-by-step (one stage at a
+  time: concept, design, shape, colours, font, effects, placement…).
+  Saved in `channel-assets/` + `channel-profile.md` and reused on every
+  video; the profile records whether the watermark is the logo, a
+  simplified version of it, or separate text.
+- **Captions** — design (font, colours incl. word highlight, background,
+  stroke/shadow), flow (karaoke / phrase-pop / line / typewriter /
+  rolling), and named animations (`Pop`, `Stamp`, `Karaoke Highlight`,
+  `Zoom Punch`, `Wave`, `Wipe Reveal`…) assigned **by story part**
+  (Hook / Buildup / Reveal / Payoff / CTA) — saved as a preset.
+- **Platforms & publish bundles** — choose where you'll post *before*
+  creating (YouTube / Instagram / Rumble / Facebook / other, multi-select;
+  same file or per-platform export). Each platform gets a copy-paste
+  bundle beside its video in `publish/<platform>/`: title, description/
+  caption, tags (incl. **YT Studio tags**), hashtags, cover/thumbnail
+  text, pinned comment.
+- **CTAs** — none / single / different per platform; tailored wording
+  styles per platform (direct, question, comment-keyword, benefit…);
+  the skill drafts 3 options per platform for you to pick.
+
 ## Rendering — local or distributed, with a live popup
 
 At render time the skill asks: **your machine, or distributed?** For
@@ -205,6 +231,8 @@ source-docs/            All-Videos-As-Text.txt — the governing content-system 
 source-skills/          vendored upstream engines (read their licences)
 tools/sync_skills.py    mirror canonical skills into every agent's folders
 voice-presets.md        fixed narrator voices per language (EN/HI/BN)
+channel-profile.md      logo/watermark/caption presets (reused every video)
+channel-assets/         logo & watermark files + editable sources (created at runtime)
 videos/<slug>/          per-video production outputs (created at runtime, git-ignored)
 ```
 

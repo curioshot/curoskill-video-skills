@@ -34,7 +34,10 @@ reference pics/docs.
 - ≥1 of the **3 E's** delivered and named? Watch-time optimized?
 - Visual effects match Video-1 categories with a purpose — anything
   reading as generic "AI slop"? Heavy-effect/device check passed?
-- CTA present and single/clear?
+- CTA present and single/clear? Per chosen platform: correct CTA type/
+  goal for that platform, keyword spelling exact, links real or honest
+  `<your link>` placeholders, spoken CTA consistent with same-file vs
+  per-platform export decision (`platforms-and-cta.md`)?
 
 ## 4. Sync (frame-accurate, when each element exists)
 
@@ -46,7 +49,10 @@ reference pics/docs.
   on transitions; **per-frame SFX audit** — list frames that need sound,
   frames wrongly silent, duplicated or mis-timed sounds.
 - **Captions** ↔ voice timing (word-level where available); caption
-  language/script as chosen; spelling-checked EN/HI/BN.
+  language/script as chosen; spelling-checked EN/HI/BN. Flow matches
+  preset (karaoke/phrase/line/typewriter/rolling) and the named animation
+  for that story part is actually used, at readable speed, with preset
+  font/colours/background/contrast (`captions.md`)?
 
 ## 5. Category-fit exactness (not approximate)
 
@@ -64,7 +70,21 @@ caption/UI safe-zones · file naming/folder tidiness · rights/credits
 for every sourced asset · anything else you notice — add it as a new
 checklist row instead of letting it slide.
 
-## 7. Delivery gate
+## 7. Preview gate, channel kit, platform bundles
+
+- Visual preview gate ⏸ happened before rendering: all-scene contact
+  sheet + object shots shown, user said go-forward (or waived, noted);
+  revisions looped with fresh sample pics.
+- Logo/watermark per `channel-profile.md`: correct files/position/size/
+  opacity/timing, alpha intact, aspect unstretched, legible at delivery
+  size, never covering faces/captions/subject; logo legible at avatar/
+  thumbnail size with correct dark/light variant.
+- Publish bundles complete per chosen platform in `publish/<platform>/`
+  (title, description/caption, YT Studio tags as comma-separated metadata
+  — not hashtags — hashtags, cover/thumbnail text, pinned comment);
+  separate exports match their bundles where that mode was chosen.
+
+## 8. Delivery gate
 
 All rows pass (or user-waived, noted), draft exported, package files
 complete (`05-package.md`), render-status finished. Present the draft

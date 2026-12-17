@@ -37,6 +37,14 @@ an effect is used), asset/code path, license/credit if sourced.
 category + asset/code) | Camera (object↔camera, see object-and-camera) |
 Music/SFX cue`
 
+## Preview stills + channel overlays
+- Every build must be able to export a cheap still frame at any scene
+  timestamp (Three.js/canvas capture, Blender/FreeCAD render, archive/
+  stock frame) — the Phase 4.5 visual preview gate contact sheet is
+  built from these (`pipeline.md`).
+- Logo placement (intro/outro) and watermark overlay follow
+  `channel-kit.md` + `channel-profile.md` — clear of captions/lower-thirds.
+
 ## Anti-slop rule
 
 Every effect must have a stated purpose tied to the script beat it serves

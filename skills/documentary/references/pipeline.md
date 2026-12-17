@@ -49,7 +49,11 @@ Edit my footage into documentary / Documentary from a long source),
 duration (`5/10/15/20/30 min` or custom), voiceover + caption languages
 and script form, topic/audience/tone (and sensitivity notes for true
 events/people), visual method/style, voice/music/TTS, export specs with
-descriptions. Then write the **plan** (`00-plan.md`): understanding,
+descriptions, watermark/logo channel kit (`channel-kit.md` — wizards one
+stage at a time if creating), caption style/flow/animations by story part
+(`captions.md`), post platforms (multi-select) + same-vs-separate export
++ CTA (`platforms-and-cta.md`, 3 drafted options per platform). Then
+write the **plan** (`00-plan.md`): understanding,
 research questions, chapter outline with a hook question + payoff per
 chapter, mini-peak map, scenes + methods, voices/music, export specs.
 **⏸ STOP after planning** — user approves or edits first.
@@ -102,20 +106,35 @@ beat-sync points (chapter titles, reveals), SFX cues, loudness target.
   portion of QA (`qa-checklist.md`) after each build. Archive/stock
   segments: record exact in/out timestamps + license in the scene table.
 
+## Phase 4.5 — Visual preview gate ⏸ (show sample pics, wait to go forward)
+
+- Render cheap test stills — **all scenes/chapters**: labeled sample
+  frames (`previews/scene-<nn>-<timestamp>.png`) into
+  `previews/contact-sheet.png` (per chapter if long), plus multi-angle
+  hero shots per created object; stock/archive scenes show chosen frames.
+  Reduced settings per device tier — no full render yet.
+- **Show the pics to the user** with labels. ⏸ Go forward, or revise
+  (notes per scene/object)? Revise → rebuild flagged scenes only →
+  fresh sample pics → show again. No rendering on unapproved visuals.
+
 ## Phase 5 — Render gate, assembly, export
 
 - ⏸ Ask local vs distributed (`rendering.md`); long renders are chunked
   per chapter/scene-range so pause/resume and device assignment work.
-- Assemble: voice, BGM/SFX, captions, lower-thirds/credits as scripted;
-  loudness normalize; export to the exact Phase-0 specs. Also export a
-  chapter-timestamp list for the description.
+- Assemble: voice, BGM/SFX, captions per preset (flow + story-part
+  animations), logo/watermark per `channel-profile.md`,
+  lower-thirds/credits as scripted; loudness normalize; export to the
+  exact Phase-0 specs — one master or per-platform exports. Also export
+  a chapter-timestamp list for the description/package.
 
 ## Phase 6 — QA + delivery
 
 - Full QA (`qa-checklist.md`) incl. fact-check pass (every factual claim
   traced to `assets-sources.md`), sync/category-fit, txt compliance,
   ffprobe verification of the final file.
-- Deliver draft + `05-package.md` (titles, thumbnail concepts + text,
-  description with chapters/credits, tags, pinned comment). Offer to
+- Deliver draft + `05-package.md` index + per-platform bundles in
+  `publish/<platform>/` (titles, thumbnail concepts + text, description
+  with chapters/credits, YT tags, hashtags, pinned comment, CTA per
+  platform). Offer to
   cut Shorts/Reels from the finished documentary via the `reel-short`
   skill. ⏸ User reviews; revisions re-enter at the owning phase.
