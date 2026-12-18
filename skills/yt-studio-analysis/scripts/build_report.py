@@ -54,6 +54,10 @@ pre{background:var(--panel);border:1px solid var(--line);padding:12px;overflow:a
 .tabs button{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:8px;cursor:pointer;margin-right:8px}
 .tabs button.on{background:var(--accent)}
 input[type=search]{padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);width:320px;max-width:90%}
+header button{background:var(--panel);color:var(--ink);border:1px solid var(--line);padding:6px 12px;border-radius:999px;cursor:pointer;font-weight:600}
+:root[data-theme="light"]{--bg:#f3f6fc;--panel:#ffffff;--ink:#16203a;--muted:#5b6b87;--line:#d3dcee}
+:root[data-theme="light"] th{background:#dbe7ff}
+:root[data-theme="light"] .badge{background:#dbe7ff}
 @media print{body{background:#fff;color:#111}header{display:none}}
 """
 
@@ -138,7 +142,11 @@ def page(title, active, body, root_prefix=""):
     return (f"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
             f"<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             f"<title>{esc(title)}</title><link rel=\"stylesheet\" href=\"{root_prefix}assets/style.css\"></head>"
-            f"<body><header><nav>{links}</nav></header><main>{body}</main></body></html>")
+            f"<body><header><nav>{links}<button id='themeToggle' type='button'>☀️ Light mode</button></nav></header><main>{body}</main>"
+            f"<script>var t=document.getElementById('themeToggle');function apply(TH){{document.documentElement.dataset.theme=TH;"
+            f"t.textContent=TH==='light'?'\\uD83C\\uDF19 Dark mode':'\\u2600\\uFE0F Light mode';try{{localStorage.setItem('cs-theme',TH)}}catch(e){{}}}}"
+            f"var cur='dark';try{{cur=localStorage.getItem('cs-theme')||'dark'}}catch(e){{}}apply(cur);"
+            f"t.onclick=function(){{apply(document.documentElement.dataset.theme==='light'?'dark':'light')}};</script></body></html>")
 
 
 def kpi_cards(metrics, videos):
