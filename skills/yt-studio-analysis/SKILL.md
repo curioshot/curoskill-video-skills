@@ -85,7 +85,9 @@ answered question, never to skip asking.
    (captions/chapters/description) → rule-match table + ranked
    retention causes + fixes (hook/trial/repost) in the report.
 5. **Report + recommendations gate** ⏸: write `report.md` + `metrics.json`
-   (`report-and-recommendations.md` template); present prioritized
+   (`report-and-recommendations.md` template), then run
+   `scripts/build_report.py <snapshot>` for the HTML site + XLSX workbook
+   (scope = user's ask: all/several/one); present prioritized
    recommendations and proposed `channel-profile.md` updates; apply
    profile updates **only after user approval**.
 6. **Feed-forward**: tell the user the snapshot path/date; the video
@@ -96,6 +98,7 @@ answered question, never to skip asking.
 ## Outputs: `channel-analysis/<YYYY-MM-DD>/`
 
 `01-brief.md` (gate log) · `report.md` · `metrics.json` ·
+`report-html/` (home/long-report/video list/per-video pages) · `report.xlsx` ·
 `screenshots/` (evidence frames) · `videos/<video-id>/`
 (`studio-metrics.md`, `gemini-context.txt`, `timeline.md`,
 `diagnosis.md`) · raw downloads only if the user exports them (keep here,

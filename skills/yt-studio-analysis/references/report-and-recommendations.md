@@ -6,9 +6,11 @@
   `{generated_at, range:{start,end,label}, channel:{id,name}, overview:{…},
   traffic:{sources:[],search_terms:[]}, audience:{geo:[],languages:[],
   devices:[],new_vs_returning:{}}, revenue_if_shown:{…}|null,
-  videos:[{id,title,url,published,views,impressions,ctr_pct,watch_hours,
-  avg_view_duration_sec,avg_view_pct,likes,comments,shares,subs,
-  retention_shape,drop_timestamps:[{t_sec,pct_left}]}],
+  scope:{mode:"all|several|one",video_ids:[...]}, recommendations:[...],
+  videos:[{id,title,url,published,content_type:"long|short",duration_sec,
+  views,impressions,ctr_pct,watch_hours,avg_view_duration_sec,avg_view_pct,
+  likes,comments,shares,subs,retention_shape,
+  retention_points:[{t_sec,pct}],drop_timestamps:[{t_sec,pct_left}]}],
   deep_dives:[{video_id,gemini_context_file,timeline_file,diagnosis_file}]}`.
   Missing ⇒ `null`, never guessed numbers.
 - `report.md` — template below. `screenshots/` — evidence frames.
@@ -50,6 +52,25 @@ row 7: user reviews `report.md` before feed-forward is used.
 - Post-publish: suggest re-running this skill at +24h/+7d/+28d for a
   newly published video; compare its retention shape to the plan's
   prediction and log prediction-vs-actual in the new snapshot's report.
+
+## Build HTML + XLSX (after report.md/metrics.json are written)
+
+Run `scripts/build_report.py <snapshot-dir>` (scope from `metrics.scope`
+or `--scope/--ids`) to generate, beside the report:
+- `report-html/` — static multi-page site: `index.html` home (KPIs,
+  top/bottom, traffic, headline recommendations), `long-report.html`
+  (this report rendered), `videos.html` (searchable/sortable list with
+  All/Long/Shorts tabs), `video-<id>.html` per in-scope video (metrics,
+  retention SVG chart from recorded points, diagnosis/timeline/Gemini
+  sections when present), `assets/style.css`. Offline, no CDN.
+- `report.xlsx` — Home · All videos · Long videos · Shorts · per-video
+  sheets (scoped videos) · Traffic & search · Audience · Revenue-if-shown
+  · Recommendations · Methods. Stdlib writer (no install needed);
+  formatted headers, filters, frozen panes.
+Scope mirrors the ask: all → every video in `metrics.videos`; several/one
+→ only `scope.video_ids` (skill sets this from the user's gate-3 picks).
+QA: open the HTML (links work from `file://`), read the XLSX back, and
+spot-check numbers against `metrics.json` before presenting (gate 7).
 
 ## metrics.json upkeep
 Append-only per snapshot folder (one date = one folder). Never edit

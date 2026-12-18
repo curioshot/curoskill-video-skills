@@ -220,7 +220,15 @@ and both video skills can cite the latest snapshot in their Phase 0.
 
 ```bash
 python skills/yt-studio-analysis/scripts/new_snapshot.py   # scaffold today's snapshot
+python skills/yt-studio-analysis/scripts/build_report.py channel-analysis/<date>  # HTML site + XLSX workbook
 ```
+
+Reports come as a static HTML site (home, long-form report, searchable
+video list with All/Long/Shorts tabs, click-through per-video analysis
+pages with retention charts and Gemini timelines) **and** an XLSX workbook
+(Home, All/Long/Shorts tables, per-video sheets, traffic, audience,
+revenue-if-included, recommendations) — scoped to exactly what you asked
+to analyze (all / several / one video).
 
 ## Channel kit, captions, platforms & CTAs
 
