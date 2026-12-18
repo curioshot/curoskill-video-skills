@@ -175,7 +175,9 @@ def build_html(snap, metrics, videos, deep_ids):
     scope_note = f"Scope: {esc((metrics.get('scope') or {}).get('mode') or 'all')} · {len(videos)} video(s)"
     by_views = sorted(videos, key=lambda v: v.get("views") or 0, reverse=True)
     top = "".join(f'<li><a href="video-{esc(v.get("id"))}.html">{esc(v.get("title"))}</a> — {esc(v.get("views"))} views</li>' for v in by_views[:5])
-    bottom = "".join(f'<li><a href="video-{esc(v.get("id"))}.html">{esc(v.get("title"))}</a> — {esc(v.get("views"))} views</li>' for v in by_views[-5:])
+    _top_ids = {v.get("id") for v in by_views[:5]}
+    _bot = [v for v in by_views[-5:] if v.get("id") not in _top_ids]
+    bottom = "".join(f'<li><a href="video-{esc(v.get("id"))}.html">{esc(v.get("title"))}</a> — {esc(v.get("views"))} views</li>' for v in _bot)
     recs = metrics.get("recommendations") or []
     rec_html = "".join(f"<li>{md_inline(str(r))}</li>" for r in recs) or "<li>No recommendations recorded in metrics.json yet.</li>"
     traffic = ((metrics.get("traffic") or {}).get("sources") or [])
@@ -185,11 +187,12 @@ def build_html(snap, metrics, videos, deep_ids):
         if isinstance(s, dict):
             val = s.get("views") or s.get("pct") or 0
             traffic_html += f"<p>{esc(s.get('name') or s.get('source'))}: {esc(val)}</p><div class='bar' style='width:{max(2, int(100 * float(val) / (tmax or 1)))}%'></div>"
+    bottom_html = f"<h2>Lowest videos</h2><ul>{bottom}</ul>" if bottom else ""
     home = (f"<h1>{esc(ch.get('name') or 'YouTube channel')} — Studio analysis</h1>"
             f"<p class='muted'>{esc(rng.get('label') or '')} {esc(rng.get('start') or '')} → {esc(rng.get('end') or '')} · {scope_note} · generated {esc(metrics.get('generated_at'))}.</p>"
             f"<div class='cards'>{kpi_cards(metrics, videos)}</div>"
             f"<p><a class='btn' href='long-report.html'>Long Video Report</a><a class='btn' href='videos.html'>Short Videos &amp; Video List</a></p>"
-            f"<h2>Top videos</h2><ul>{top}</ul><h2>Lowest videos</h2><ul>{bottom}</ul>"
+            f"<h2>Top videos</h2><ul>{top}</ul>{bottom_html}"
             f"<h2>Traffic sources</h2>{traffic_html or '<p class=muted>No traffic data recorded.</p>'}"
             f"<h2>Headline recommendations</h2><ul>{rec_html}</ul>")
     (out / "index.html").write_text(page("Home — Studio analysis", "index.html", home), encoding="utf-8")
