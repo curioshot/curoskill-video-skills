@@ -56,7 +56,12 @@ row 7: user reviews `report.md` before feed-forward is used.
 ## Build HTML + XLSX (after report.md/metrics.json are written)
 
 Run `scripts/build_report.py <snapshot-dir>` (scope from `metrics.scope`
-or `--scope/--ids`) to generate, beside the report:
+or `--scope/--ids`) to generate, beside the report. **Templates live in
+the skill** (`templates/page-shell.html.tmpl`, `templates/style.css`,
+`templates/metrics.example.json`, map in `templates/VARIABLES.md`): every
+title/value is a variable sourced from `metrics.json` (+ per-video files)
+— the agent places values there, the builder substitutes them in; edit
+the template files to rebrand future reports:
 - `report-html/` — static multi-page site: `index.html` home (KPIs,
   top/bottom, traffic, headline recommendations), `long-report.html`
   (this report rendered), `videos.html` (searchable/sortable list with

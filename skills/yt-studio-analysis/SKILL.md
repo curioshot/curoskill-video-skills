@@ -87,7 +87,10 @@ answered question, never to skip asking.
 5. **Report + recommendations gate** ⏸: write `report.md` + `metrics.json`
    (`report-and-recommendations.md` template), then run
    `scripts/build_report.py <snapshot>` for the HTML site + XLSX workbook
-   (scope = user's ask: all/several/one) — plus, when the user asks for a
+   (scope = user's ask: all/several/one; titles/values are variables —
+   agent fills `metrics.json` from `templates/metrics.example.json` and
+   the builder substitutes them into `templates/page-shell.html.tmpl` +
+   `templates/style.css`, see `templates/VARIABLES.md`) — plus, when the user asks for a
    more designed demo, the optional React Bits presentation app
    (`report-and-recommendations.md` §React Bits, fetched on use, never
    committed); present prioritized

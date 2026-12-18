@@ -1,0 +1,79 @@
+{
+ "_note": "EXAMPLE VARIABLES FILE — copy to <snapshot>/metrics.json and replace every value (titles, numbers, urls, dates) with the real Studio values you read. The builder (scripts/build_report.py) substitutes these into templates/ automatically. Demo values below are invented samples.",
+ "generated_at": "2026-12-18",
+ "range": {"start": "2026-11-20", "end": "2026-12-18", "label": "Last 28 days (DEMO SAMPLE DATA)"},
+ "channel": {"id": "DEMO", "name": "Demo Channel (sample data — not real analytics)"},
+ "scope": {"mode": "all", "video_ids": ["demo-long-001", "demo-long-002", "demo-short-001"]},
+ "overview": {"views": 48200, "watch_hours": 3120, "subscribers": 214, "ctr_pct": 6.8, "avg_view_pct": 41.2},
+ "traffic": {
+   "sources": [
+     {"name": "Browse features", "views": 22100},
+     {"name": "Suggested videos", "views": 12400},
+     {"name": "YouTube search", "views": 8100},
+     {"name": "Shorts feed", "views": 4600},
+     {"name": "External", "views": 1000}
+   ],
+   "search_terms": [
+     {"term": "how does a rocket work", "views": 2400},
+     {"term": "rocket engine explained hindi", "views": 1350},
+     {"term": "space facts bangla", "views": 820}
+   ]
+ },
+ "audience": {
+   "geo": [{"name": "India", "pct": 38}, {"name": "Bangladesh", "pct": 27}, {"name": "United States", "pct": 12}],
+   "languages": [{"name": "Hindi", "pct": 44}, {"name": "Bengali", "pct": 31}, {"name": "English", "pct": 25}],
+   "devices": [{"name": "Mobile", "pct": 82}, {"name": "Computer", "pct": 13}, {"name": "TV", "pct": 5}],
+   "new_vs_returning": {"new_pct": 71, "returning_pct": 29}
+ },
+ "revenue_if_shown": {"estimated_revenue_usd": 0, "note": "DEMO placeholder — replace/remove with real Studio numbers when included"},
+ "recommendations": [
+   "Copy the rocket video's first-30s question hook (steep-drop fix) into the next explainer — it held 61% at 2:00 vs channel baseline 38%.",
+   "Move the title card after the hook: demo-long-002 lost 31% by 0:18 during dead intro — cut intro to <5s.",
+   "Make a Hindi version of the top Short: 44% of watch time is Hindi but only 1 of 3 videos has Hindi captions."
+ ],
+ "videos": [
+  {
+   "id": "demo-long-001", "title": "DEMO: Why Rockets Don't Fall — 12 min explainer",
+   "url": "https://www.youtube.com/watch?v=demo-long-001", "published": "2026-11-28",
+   "content_type": "long", "duration_sec": 720,
+   "views": 38100, "impressions": 520000, "ctr_pct": 7.3, "watch_hours": 2900,
+   "avg_view_pct": 44.1, "avg_view_duration_sec": 317, "likes": 1420, "comments": 186, "shares": 240, "subs": 168,
+   "retention_shape": "mid sag (buildup)",
+   "retention_points": [
+     {"t_sec": 0, "pct": 100}, {"t_sec": 5, "pct": 78}, {"t_sec": 30, "pct": 65},
+     {"t_sec": 120, "pct": 52}, {"t_sec": 240, "pct": 41}, {"t_sec": 360, "pct": 38},
+     {"t_sec": 540, "pct": 31}, {"t_sec": 700, "pct": 26}, {"t_sec": 720, "pct": 25}
+   ],
+   "drop_timestamps": [{"t_sec": 30, "pct_left": 65}, {"t_sec": 240, "pct_left": 41}, {"t_sec": 540, "pct_left": 31}]
+  },
+  {
+   "id": "demo-long-002", "title": "DEMO: History of the Printing Press (slow intro)",
+   "url": "https://www.youtube.com/watch?v=demo-long-002", "published": "2026-12-05",
+   "content_type": "long", "duration_sec": 540,
+   "views": 8200, "impressions": 210000, "ctr_pct": 3.9, "watch_hours": 210,
+   "avg_view_pct": 28.4, "avg_view_duration_sec": 153, "likes": 210, "comments": 22, "shares": 18, "subs": 31,
+   "retention_shape": "steep early drop (hook)",
+   "retention_points": [
+     {"t_sec": 0, "pct": 100}, {"t_sec": 5, "pct": 82}, {"t_sec": 18, "pct": 55},
+     {"t_sec": 30, "pct": 47}, {"t_sec": 120, "pct": 36}, {"t_sec": 300, "pct": 24}, {"t_sec": 540, "pct": 15}
+   ],
+   "drop_timestamps": [{"t_sec": 18, "pct_left": 55}]
+  },
+  {
+   "id": "demo-short-001", "title": "DEMO Short: 3 space facts in 40 seconds",
+   "url": "https://www.youtube.com/shorts/demo-short-001", "published": "2026-12-10",
+   "content_type": "short", "duration_sec": 40,
+   "views": 1900, "impressions": 31000, "ctr_pct": 6.1, "watch_hours": 10,
+   "avg_view_pct": 88.2, "avg_view_duration_sec": 35, "likes": 140, "comments": 31, "shares": 12, "subs": 15,
+   "retention_shape": "high flat (good)",
+   "retention_points": [
+     {"t_sec": 0, "pct": 100}, {"t_sec": 5, "pct": 94}, {"t_sec": 20, "pct": 90}, {"t_sec": 40, "pct": 84}
+   ],
+   "drop_timestamps": []
+  }
+ ],
+ "deep_dives": [
+   {"video_id": "demo-long-001", "gemini_context_file": "videos/demo-long-001/gemini-context.txt", "timeline_file": "videos/demo-long-001/timeline.md", "diagnosis_file": "videos/demo-long-001/diagnosis.md"},
+   {"video_id": "demo-short-001", "gemini_context_file": "videos/demo-short-001/gemini-context.txt", "timeline_file": "videos/demo-short-001/timeline.md", "diagnosis_file": "videos/demo-short-001/diagnosis.md"}
+ ]
+}

@@ -136,17 +136,36 @@ def svg_chart(points, w=720, h=220):
             f'<text x="{w - pad - 40}" y="{h - 8}" fill="#9aa7bd" font-size="12">{tmax:.0f}s</text></svg>')
 
 
+TEMPLATES_DIR = Path(__file__).resolve().parent.parent / "templates"
+THEME_SCRIPT = ("<script>var t=document.getElementById('themeToggle');"
+                "function apply(TH){document.documentElement.dataset.theme=TH;"
+                "t.textContent=TH==='light'?'🌙 Dark mode':'☀️ Light mode';"
+                "try{localStorage.setItem('cs-theme',TH)}catch(e){}}"
+                "var cur='dark';try{cur=localStorage.getItem('cs-theme')||'dark'}catch(e){}apply(cur);"
+                "t.onclick=function(){apply(document.documentElement.dataset.theme==='light'?'dark':'light')};"
+                "</script>")
+
+
+def _template(name):
+    p = TEMPLATES_DIR / name
+    return p.read_text(encoding="utf-8") if p.exists() else None
+
+
 def page(title, active, body, root_prefix=""):
     nav = [("index.html", "Home"), ("long-report.html", "Long Report"), ("videos.html", "Video List")]
     links = "".join(f'<a href="{root_prefix}{href}" class="{"active" if href == active else ""}">{label}</a>' for href, label in nav)
+    nav_html = links + "<button id='themeToggle' type='button'>☀️ Light mode</button>"
+    tmpl = _template("page-shell.html.tmpl")
+    if tmpl is not None:
+        return (tmpl.replace("{{title}}", esc(title))
+                    .replace("{{css_href}}", f"{root_prefix}assets/style.css")
+                    .replace("{{nav}}", nav_html)
+                    .replace("{{body}}", body)
+                    .replace("{{theme_script}}", THEME_SCRIPT))
     return (f"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">"
             f"<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             f"<title>{esc(title)}</title><link rel=\"stylesheet\" href=\"{root_prefix}assets/style.css\"></head>"
-            f"<body><header><nav>{links}<button id='themeToggle' type='button'>☀️ Light mode</button></nav></header><main>{body}</main>"
-            f"<script>var t=document.getElementById('themeToggle');function apply(TH){{document.documentElement.dataset.theme=TH;"
-            f"t.textContent=TH==='light'?'\\uD83C\\uDF19 Dark mode':'\\u2600\\uFE0F Light mode';try{{localStorage.setItem('cs-theme',TH)}}catch(e){{}}}}"
-            f"var cur='dark';try{{cur=localStorage.getItem('cs-theme')||'dark'}}catch(e){{}}apply(cur);"
-            f"t.onclick=function(){{apply(document.documentElement.dataset.theme==='light'?'dark':'light')}};</script></body></html>")
+            f"<body><header><nav>{nav_html}</nav></header><main>{body}</main>{THEME_SCRIPT}</body></html>")
 
 
 def kpi_cards(metrics, videos):
@@ -177,7 +196,8 @@ def kv_table(d):
 def build_html(snap, metrics, videos, deep_ids):
     out = snap / "report-html"
     (out / "assets").mkdir(parents=True, exist_ok=True)
-    (out / "assets" / "style.css").write_text(CSS, encoding="utf-8")
+    _css = _template("style.css") or CSS
+    (out / "assets" / "style.css").write_text(_css, encoding="utf-8")
     rng = metrics.get("range") or {}
     ch = metrics.get("channel") or {}
     scope_note = f"Scope: {esc((metrics.get('scope') or {}).get('mode') or 'all')} · {len(videos)} video(s)"
