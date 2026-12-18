@@ -225,7 +225,10 @@ python skills/yt-studio-analysis/scripts/build_report.py channel-analysis/<date>
 
 Reports come as a static HTML site (home, long-form report, searchable
 video list with All/Long/Shorts tabs, click-through per-video analysis
-pages with retention charts and Gemini timelines) **and** an XLSX workbook
+pages with retention charts and Gemini timelines) — with an optional
+**React Bits** presentation app (Particles, SplitText, BlurText, CountUp,
+SpotlightCard, TiltedCard; fetched on use via the shadcn CLI, built in the
+snapshot, never committed) for a designed demo — **and** an XLSX workbook
 (Home, All/Long/Shorts tables, per-video sheets, traffic, audience,
 revenue-if-included, recommendations) — scoped to exactly what you asked
 to analyze (all / several / one video).

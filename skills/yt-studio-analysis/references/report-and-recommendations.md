@@ -72,6 +72,34 @@ Scope mirrors the ask: all → every video in `metrics.videos`; several/one
 QA: open the HTML (links work from `file://`), read the XLSX back, and
 spot-check numbers against `metrics.json` before presenting (gate 7).
 
+## Optional React Bits presentation (designed demo / showcase)
+
+When the user asks for a more designed/realistic presentation, build an
+**additional** React report app in the snapshot (never replacing the
+static HTML/XLSX defaults): `report-react/` (Vite + React, `base: './'`),
+data bound from the same `metrics.json`.
+
+- Fetch components the upstream way — `npx shadcn@latest add
+  @react-bits/<Name>-JS-CSS` (or copy source by hand from
+  github.com/DavidHDev/react-bits `src/content/…`) into
+  `report-react/src/components/reactbits/`. Components proven in the
+  demo: `Particles` (hero background), `SplitText` (hero title),
+  `BlurText` (subtitle/recommendations), `CountUp` (KPI numbers),
+  `SpotlightCard` (KPI cards), `TiltedCard` (video cards → detail).
+  Deps per component (gsap/@gsap/react for SplitText, motion for
+  BlurText/CountUp) — install into the demo app only, report cost first.
+- **Classic-JSX gotcha (learned):** these sources compile to
+  `React.createElement` — add `import React from 'react';` to every
+  copied component file *and* to `App.jsx`, or the page renders blank
+  with "React is not defined".
+- Build with `npm run build`; present `report-react/dist/index.html`.
+  Views: Home (particles hero + animated KPIs + traffic + tilted video
+  cards) · Long report · Video list (search/tabs) · per-video detail
+  (retention chart, rule-match, causes/fixes, timeline).
+- **Licence:** React Bits is MIT + Commons Clause — use in apps is fine,
+  but do not sell/redistribute the components themselves. Copied sources
+  live only in the git-ignored snapshot; never commit them to this repo.
+
 ## metrics.json upkeep
 Append-only per snapshot folder (one date = one folder). Never edit
 numbers after the fact — regenerate from Studio if a page was misread,
