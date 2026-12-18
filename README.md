@@ -61,6 +61,7 @@ itself while the video is being made:
 |---|---|---|---|
 | **`reel-short`** — CuroSkill — Reel & Shorts | YouTube Shorts / Reels / TikTok, 9:16 | 30s · 45s · 55s · 60s · 75s · 120s (or custom) | Clip a long video/stream into vertical clips · edit footage with motion graphics · remake a reference video |
 | **`documentary`** — CuroSkill — Documentary | Long-form faceless documentaries, 16:9 | 5 · 10 · 15 · 20 · 30 min (or custom) | Chaptered cold-open structure · edit footage into documentary style · restructure a long source into chapters |
+| **`yt-studio-analysis`** — CuroSkill — YouTube Studio Analysis | Your channel's evidence, 15 min–1 h | Last 28d / 90d (custom) | Studio retention/CTR/traffic/audience diagnosis · Gemini per-video timeline deep-dives for videos you pick · recommendations that feed the next video's plan |
 
 Both skills share: research with cited sources and license/credit logging,
 timed scripts (~130–150 wpm word budgets that sum exactly to your chosen
@@ -203,6 +204,24 @@ packages the approved plan needs. Typical needs, all free/open-source:
   or autonomous. Fixed narrator presets per language persist in
   [`voice-presets.md`](voice-presets.md).
 
+## YouTube Studio analysis
+
+`yt-studio-analysis` reads **your own channel** in YouTube Studio through
+your logged-in browser (you sign in yourself — no credentials stored):
+channel health, traffic/search, audience language & geography, revenue
+if shown and included, and a per-video table. You then **pick which
+video(s)** get a Gemini deep-dive (whole-video context, txt timeline,
+drop-point causes cross-questioned, verified against the real video) —
+matched against the content system (4 S's, Q&A, Modern Arc, retention
+shapes) to explain *why* retention is bad and what to fix. Output is a
+dated, git-ignored report in `channel-analysis/<date>/`; recommendations
+and proposed `channel-profile.md` updates apply only after your approval,
+and both video skills can cite the latest snapshot in their Phase 0.
+
+```bash
+python skills/yt-studio-analysis/scripts/new_snapshot.py   # scaffold today's snapshot
+```
+
 ## Channel kit, captions, platforms & CTAs
 
 - **Logo & watermark** — asked in Phase 0: none / you have one (give its
@@ -251,6 +270,7 @@ voice-presets.md        fixed narrator voices per language (EN/HI/BN)
 channel-profile.md      logo/watermark/caption presets (reused every video)
 channel-assets/         logo & watermark files + editable sources (created at runtime)
 videos/<slug>/          per-video production outputs (created at runtime, git-ignored)
+channel-analysis/<date>/  YouTube Studio snapshots + reports (runtime, git-ignored — may contain revenue)
 ```
 
 Agent folders (`.opencode/`, `.claude/`, `.agents/`, `.codex/`,

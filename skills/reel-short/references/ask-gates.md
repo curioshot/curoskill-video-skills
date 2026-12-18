@@ -66,7 +66,7 @@ NOT-waivable row; "render locally" *is* an answer to row 11).
    row. For waivable rows, "already answered earlier in this conversation"
    must be quotable in the log.
 4. Intake completeness: every sub-question in `intake-questions.md`
-   §§1–9 (incl. watermark/logo source, caption animation per story part,
+   §§1–10 (incl. watermark/logo source, caption animation per story part,
    platform same-vs-separate, CTA goal/drafts) is either asked-and-answered
    or explicitly answered already — "user gave a long prompt" rarely covers
-   all §§1–9, so ask the remainder in one message (row 1).
+   all §§1–10, so ask the remainder in one message (row 1).

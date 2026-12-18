@@ -13,7 +13,7 @@ phase depends on is logged as asked-and-answered by the user. Blank
 NOT-waivable row → STOP and ask (short re-ask if waved off; "just do
 everything" is not an answer, "render locally" answers row 11).
 Defaults/autonomous applies only *inside* an answered question — never
-to skip asking. Intake §§1–9 must each be asked or already answered in
+to skip asking. Intake §§1–10 must each be asked or already answered in
 the user's words; a long user prompt rarely covers all of them.
 
 ## Reference analysis (only when the user shares a link / says "like this video")
@@ -157,5 +157,7 @@ source, beat-sync points, SFX cues, loudness target + FFmpeg settings).
   `publish/<platform>/` (title/description-or-caption/tags incl. YT
   Studio tags, hashtags, cover text, pinned comment, CTA per platform;
   trial-reel variants if chosen; repost-variant notes if this is a
-  repost). ⏸ User reviews; revisions loop back to the owning
-  phase (diagnose with the retention-shape rules if analytics are shared).
+  repost). Suggest a `yt-studio-analysis` re-check at +24h/+7d/+28d after
+  publishing (actual retention vs this plan's prediction). ⏸ User
+  reviews; revisions loop back to the owning phase (diagnose with the
+  retention-shape rules if analytics are shared).

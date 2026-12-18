@@ -91,6 +91,13 @@ whole-video / per-scene / keyword triggers. Preset saved to
   the user to pick/edit in the plan. Placement confirmed (spoken /
   on-screen / pinned / description / end screen).
 
+## 10. Channel evidence — YouTube Studio snapshot (optional)
+Ask: use the latest `yt-studio-analysis` snapshot (`channel-analysis/<date>/`,
+cite its date in the brief + gate log row 1) / run a fresh Studio analysis
+first (via the `yt-studio-analysis` skill) / none. If used: topic/format/
+duration/language/caption/CTA choices must justify deviations from its
+baseline + recommendations at the plan stop-gate.
+
 ## Outputs the skill must produce (per video)
 
 `videos/<slug>/`: `00-plan.md` (approved plan) · `01-brief.md` (all Phase-0

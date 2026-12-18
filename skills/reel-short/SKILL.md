@@ -115,7 +115,8 @@ Read `references/pipeline.md` in full and follow its phases in order:
    or custom, voiceover language EN/HI/BN, caption language + script form,
    topic/audience/tone, creation mode, visual method, voice/music/TTS,
    export specs with descriptions, watermark/logo channel kit, caption
-   style/flow/animations by story part, post platforms + CTA).
+   style/flow/animations by story part, post platforms + CTA, optional
+   `yt-studio-analysis` snapshot use (cite date in brief/gate log)).
    **Stop after the plan → user approval.**
 1. Collect sources: web research for facts, reference pics/videos/docs for
    real objects → `assets-sources.md` (link + license/credit per source).

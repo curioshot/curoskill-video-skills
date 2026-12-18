@@ -9,6 +9,9 @@
 # Per-video production outputs
 /videos/
 
+# YouTube Studio analysis snapshots (may contain revenue data — local only)
+/channel-analysis/
+
 # Python
 __pycache__/
 *.pyc

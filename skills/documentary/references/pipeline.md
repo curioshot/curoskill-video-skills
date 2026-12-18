@@ -12,7 +12,7 @@ phase depends on is logged as asked-and-answered by the user. Blank
 NOT-waivable row → STOP and ask (short re-ask if waved off; "just do
 everything" is not an answer, "render locally" answers row 11).
 Defaults/autonomous applies only *inside* an answered question — never
-to skip asking. Intake §§1–9 must each be asked or already answered in
+to skip asking. Intake §§1–10 must each be asked or already answered in
 the user's words; a long user prompt rarely covers all of them.
 
 ## Reference analysis (only when the user shares a link / says "like this video")
@@ -157,4 +157,6 @@ beat-sync points (chapter titles, reveals), SFX cues, loudness target.
   with chapters/credits, YT tags, hashtags, pinned comment, CTA per
   platform). Offer to
   cut Shorts/Reels from the finished documentary via the `reel-short`
-  skill. ⏸ User reviews; revisions re-enter at the owning phase.
+  skill, and a `yt-studio-analysis` re-check at +24h/+7d/+28d after
+  publishing (actual retention vs prediction). ⏸ User reviews;
+  revisions re-enter at the owning phase.

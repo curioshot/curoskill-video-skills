@@ -115,7 +115,8 @@ Read `references/pipeline.md` in full and follow its phases in order:
    language + script form, topic/audience/tone, creation mode, visual
    method/style, voice/music/TTS, export specs with descriptions,
    watermark/logo channel kit, caption style/flow/animations by story
-   part, post platforms + CTA).
+   part, post platforms + CTA, optional `yt-studio-analysis` snapshot
+   use (cite date in brief/gate log)).
    **Stop after the plan → user approval.**
 1. Collect sources: deep web research + primary/reference pics, videos,
    docs → `assets-sources.md` (link + license/credit per source; facts
