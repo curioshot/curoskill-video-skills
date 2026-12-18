@@ -25,6 +25,11 @@ in `01-brief.md`). Preview *stills* shown at the visual preview gate are
 not the full render and never replace this ask. Same rule for the other
 gates in `ask-gates.md`: plan approval, installs, device-power confirm,
 object briefs, channel-kit stages, preview go-forward, draft review.
+Maintain the **gate log in `01-brief.md`** (`ask-gates.md` template) and
+run its **phase-entry self-check before every phase**: a phase starts only
+when its gates are logged as answered — a blank NOT-waivable row means
+STOP and ask. Defaults/autonomous applies only *inside* an answered
+question, never to skip asking.
 
 ## Authority order (highest first)
 

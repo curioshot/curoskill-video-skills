@@ -4,6 +4,17 @@ Follow in order. ⏸ = stop and wait for the user. Output files go in
 `videos/<slug>/` inside the project (if this skill was copied to a global
 skills folder, use the current working project's `videos/`).
 
+## Phase-entry check (before EVERY phase — force against skipped asks)
+
+Maintain the gate log in `01-brief.md` (`ask-gates.md` template) from
+intake on. Before starting any phase, verify silently: every gate that
+phase depends on is logged as asked-and-answered by the user. Blank
+NOT-waivable row → STOP and ask (short re-ask if waved off; "just do
+everything" is not an answer, "render locally" answers row 11).
+Defaults/autonomous applies only *inside* an answered question — never
+to skip asking. Intake §§1–9 must each be asked or already answered in
+the user's words; a long user prompt rarely covers all of them.
+
 ## Reference analysis (only when the user shares a link / says "like this video")
 
 1. Restate the prompt in your own words: what should be copied (subject?

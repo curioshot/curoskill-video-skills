@@ -31,3 +31,42 @@ Also:
   straight-to-render workflow past rows 3/10/11.
 - Record every gate outcome in `01-brief.md` (question → answer, or
   "pre-authorized by user at <quote>").
+
+## Gate log — mandatory record (copy into `01-brief.md` at intake)
+
+Create this table in `01-brief.md` before Phase 0 and keep it updated.
+**A phase may start only when every gate up to it is logged as answered.**
+A blank NOT-waivable row = STOP and ask now (re-ask short if the user
+tried to wave it off — "just do everything" is not an answer to a
+NOT-waivable row; "render locally" *is* an answer to row 11).
+
+| Gate | Asked (what/when) | User's answer (quote/short) | Proceed? |
+|---|---|---|---|
+| 1 Phase 0 intake (all sub-items: format, duration, languages, topic, mode, visuals, voice/TTS, export specs, channel kit, captions, platforms, CTA) | | | |
+| 2 Reference understanding (if link/reference) | | | |
+| 3 Plan approval ⏸ | | | |
+| 4 Installs for missing PC/packages/models | | | |
+| 5 Device-power confirm | | | |
+| 6 Object briefs (per object) | | | |
+| 7 Channel-kit stages (per stage) | | | |
+| 8 Caption/CTA picks | | | |
+| 9 Lemo fetch (if chosen) | | | |
+| 10 Visual preview go-forward ⏸ | | | |
+| 11 RENDER own-vs-distributed + go-ahead ⏸ | | | |
+| 12 Draft review ⏸ | | | |
+
+## Phase-entry self-check (before EVERY phase, silently)
+
+1. Look at the gate log: is every gate this phase depends on answered?
+2. Are you about to act on an assumption the user never confirmed
+   ("they probably want…", "defaults…")? That is a skipped ask — go ask.
+3. Rule for defaults: **autonomous/defaults applies only *inside* an
+   answered question** (e.g. after asking export specs, the user picks
+   "AI recommend" → you choose). It never replaces asking a NOT-waivable
+   row. For waivable rows, "already answered earlier in this conversation"
+   must be quotable in the log.
+4. Intake completeness: every sub-question in `intake-questions.md`
+   §§1–9 (incl. watermark/logo source, caption animation per story part,
+   platform same-vs-separate, CTA goal/drafts) is either asked-and-answered
+   or explicitly answered already — "user gave a long prompt" rarely covers
+   all §§1–9, so ask the remainder in one message (row 1).

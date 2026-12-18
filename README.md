@@ -37,7 +37,10 @@ itself while the video is being made:
   ask **"Render on your own machine, or distributed?"** and wait for your
   go-ahead; "defaults/autonomous" never waives it. Same non-waivable
   pattern for installs, device-power confirmation, object briefs,
-  visual-preview go-forward, and draft review.
+  visual-preview go-forward, and draft review. Enforcement is mechanical:
+  every video's `01-brief.md` carries a **gate log** (all 12 gates), and
+  the agent runs a phase-entry self-check before each phase — a phase
+  starts only when its gates are logged as answered by you.
 - **Governed by a proven content system** — the rules distilled from
   `source-docs/All-Videos-As-Text.txt` (see [Content system](#content-system)).
 - **PC readiness, proven not assumed** — on *any* PC, the skill verifies
